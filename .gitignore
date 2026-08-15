@@ -1,0 +1,22 @@
+.vercel
+.env*
+
+# ============================================================
+# Archivos con credenciales hardcodeadas antiguas
+# NO SUBIR A GITHUB
+# ============================================================
+BASE_DE_DATOS_COMPLETA_Dulces_Wonka.sql
+SQL_PARA_NUEVA_BASE_yiyzjqnwnlqhdmgwzeqr.sql
+SUPABASE_STORAGE_COMPLETO.sql
+supabase_fix_yiyzjqnwnlqhdmgwzeqr.sql
+fix_login_admin.sql
+fix_login_definitivo.sql
+fix_login_pgcrypto.sql
+test_login.sql
+test_login_ok.sql
+supabase_storage_setup.sql
+
+# Build outputs / temporales
+.DS_Store
+Thumbs.db
+*.log

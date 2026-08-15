@@ -1,0 +1,14 @@
+# Solo ignorar artefactos locales y sensibles
+.env
+.venv/
+node_modules/
+.vercel/
+.git/
+
+# Archivos no públicos del proyecto
+*.sql
+*.ps1
+README.md
+*.md
+
+# No excluir assets públicos: images/ y videos/ deben publicarse en Vercel
